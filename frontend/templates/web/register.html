@@ -265,7 +265,7 @@
                                 </div>
                                 <div id="payableAmountBadge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-600 text-white font-extrabold text-xs shadow-sm">
                                     <span>Total Payable:</span>
-                                    <span id="payableAmountText">₹700 (2 Members)</span>
+                                    <span id="payableAmountText">₹600 (2 Members)</span>
                                 </div>
                             </div>
 
@@ -317,7 +317,7 @@
                                         </div>
                                         <div class="flex items-center justify-between py-1.5 border-b border-slate-100">
                                             <span class="text-slate-500 font-semibold">Per-head Rate:</span>
-                                            <span class="font-bold text-[#ff3b5c]">₹350 per participant</span>
+                                            <span class="font-bold text-[#ff3b5c]">₹300 per participant</span>
                                         </div>
                                     </div>
 
@@ -325,7 +325,7 @@
                                         <div class="font-bold flex items-center gap-1 text-amber-800">
                                             <i class="ri-information-line text-sm"></i> Payment Instructions:
                                         </div>
-                                        <div>1. Pay team registration fee (<strong id="instructionFee">₹700</strong> for <span id="instructionMembers">2 members</span>) via PhonePe / UPI.</div>
+                                        <div>1. Pay team registration fee (<strong id="instructionFee">₹600</strong> for <span id="instructionMembers">2 members</span>) via PhonePe / UPI.</div>
                                         <div>2. Note down the <strong>12-digit UTR Number</strong> & save a <strong>payment screenshot</strong>.</div>
                                     </div>
                                 </div>
@@ -419,7 +419,7 @@
         }
         function updatePaymentFee() {
             const size = parseInt(document.getElementById('teamSize').value) || 2;
-            const total = size * 350;
+            const total = size * 300;
             const feeBadge = document.getElementById('payableAmountText');
             const instructionFee = document.getElementById('instructionFee');
             const instructionMembers = document.getElementById('instructionMembers');
